@@ -1,0 +1,3 @@
+Module	Section	Sample Name	Source
+FastQC	all_sections	results | fastqc_raw | sample_1	/mnt/d/Genomic-Variant-Pipeline/results/fastqc_raw/sample_1_fastqc.zip
+FastQC	all_sections	results | fastqc_raw | sample_2	/mnt/d/Genomic-Variant-Pipeline/results/fastqc_raw/sample_2_fastqc.zip
